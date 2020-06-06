@@ -1,4 +1,4 @@
-# Software we use to code
+# Software we use to code and work
 
 ## IDE
 
@@ -26,3 +26,7 @@ While installing, git will ask you for some settings you need to configure. You 
 ## Git-GUI
 
 It is totally fine if you use a GUI for git of your own choice. We **recommend** to use git from commandline or the built-in git-gui, but we do not force you.
+
+## launch4j
+
+Users often do not like launching a JAR-file directly. For that reason, we use "launch4j" to wrap the JAR-file in a system-specific executable file (for example ".exe" on windows). If you are unfamiliar with "launch4j", you can visit our wiki-page "All about launch4j" to learn how to use it to wrap a JAR-file.
